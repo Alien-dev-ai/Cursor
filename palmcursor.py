@@ -4,6 +4,8 @@ import mouse
 import numpy as np
 import time
 
+import utils.transport
+import utils.session
 detector = HandDetector(detectionCon=0.9,maxHands=1)
 
 cap = cv2.VideoCapture(0)
